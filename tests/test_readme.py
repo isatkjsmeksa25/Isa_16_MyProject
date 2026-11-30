@@ -12,7 +12,7 @@ class ReadmeTests(unittest.TestCase):
         self.assertIn("## Daftar Isi", text)
         self.assertIn("<details>", text)
         self.assertIn("> [!NOTE]", text)
-        self.assertIn("Cara Mengganti Screenshot", text)
+        self.assertIn("Cara Build di Windows", text)
 
     def test_all_screenshot_references_exist(self):
         text = README.read_text(encoding="utf-8")
