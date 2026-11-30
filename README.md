@@ -17,10 +17,9 @@ Aplikasi rekomendasi menu makanan berdasarkan bahan yang tersedia. Dibuat dengan
 - [Fitur Utama](#fitur-utama)
 - [Arsitektur](#arsitektur)
 - [Cara Menjalankan](#cara-menjalankan)
-- [Cara Build Windows](#cara-build-windows)
+- [Cara Build di Windows](#cara-build-windows)
 - [Cara Menjalankan Pengujian](#cara-menjalankan-pengujian)
 - [Versi Web PWA](#versi-web-pwa)
-- [Cara Mengganti Screenshot](#cara-mengganti-screenshot)
 - [Batasan](#batasan)
 - [Lisensi](#lisensi)
 
@@ -150,15 +149,6 @@ python menuku-web\api\index.py
 ```
 
 Lalu buka `http://localhost:8000`.
-
-## Cara Mengganti Screenshot
-
-1. Ambil screenshot baru dari aplikasi.
-2. Simpan di folder `docs/screenshots/` dengan nama yang sama, misalnya `kivy-hasil.png`.
-3. Commit dan push perubahan ke GitHub.
-4. Refresh halaman README di GitHub.
-5. Jika nama file diganti, ubah juga baris:
-   `![...](docs/screenshots/nama-baru.png)`
 
 ## Batasan
 
