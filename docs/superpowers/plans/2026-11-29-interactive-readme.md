@@ -34,7 +34,7 @@
 - Create: `docs/screenshots/web-pwa.png`
 
 **Interfaces:**
-- Consumes: existing local screenshots in `C:\Temp\opencode\` and the live URL `https://isa-16-my-project.vercel.app`.
+- Consumes: existing local screenshots in `C:\Temp\opencode\` and the live URL `https://resepmenuku.vercel.app`.
 - Produces: three PNG files referenced by `README.md`.
 
 - [ ] **Step 1: Create the directory**
@@ -49,7 +49,7 @@ Copy `C:\Temp\opencode\stage7d_1000x760_popup0003.png` to `docs/screenshots/kivy
 
 - [ ] **Step 3: Capture web screenshot**
 
-Using the browser tool, open `https://isa-16-my-project.vercel.app`, focus the tab, capture the viewport, and save it as `docs/screenshots/web-pwa.png`.
+Using the browser tool, open `https://resepmenuku.vercel.app`, focus the tab, capture the viewport, and save it as `docs/screenshots/web-pwa.png`.
 
 - [ ] **Step 4: Verify assets**
 

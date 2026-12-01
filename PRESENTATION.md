@@ -3,7 +3,7 @@
 **Judul video:** PROJEK PYTHON - 16 Isa Fadhil Lufthansa Zhuliand - XI TKJ 1 - MenuKu  
 **Total durasi target:** ±17 menit  
 **Repo:** https://github.com/isatkjsmeksa25/Isa_16_MyProject  
-**Web:** https://isa-16-my-project.vercel.app  
+**Web:** https://resepmenuku.vercel.app  
 
 > Catatan: ini bukan naskah untuk dibaca kaku. Pakai sebagai poin, lalu jelaskan dengan bahasamu sendiri.
 
