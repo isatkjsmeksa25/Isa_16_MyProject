@@ -139,7 +139,7 @@ Saat ini 78 tes lulus.
 Versi web terpisah ada di folder `menuku-web` dan sudah di-deploy ke:
 
 ```text
-https://isa-16-my-project.vercel.app
+https://resepmenuku.vercel.app
 ```
 
 Cara menjalankan lokal:
