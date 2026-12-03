@@ -594,6 +594,10 @@ class MenuKuApp(App):
 
         self.result_body.add_widget(card)
 
+    content.add_widget(self.section_label)("BAHAN TERSEDIA")
+    content.add_widget(self.section_label)("BAHAN YANG KURANG")
+    content.add_widget(self.section_label)("LANGKAH MEMASAK")
+
     def show_recipe_detail(self, recommendation):
         recipe = recommendation.recipe
         matched = recommendation.matched_ingredients
